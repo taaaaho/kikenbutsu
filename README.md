@@ -1,6 +1,6 @@
 # kikenbutsu
 
-iOSアプリ「危険物乙4 合格予測（非公式）」の公開情報（サポート・プライバシーポリシー・利用規約）を管理するリポジトリです。GitHub Pages（`main` ブランチの `/docs`）で公開しています。
+iOSアプリ「危険物乙4・甲種・丙種 問題集と模試（非公式）」の公開情報（サポート・プライバシーポリシー・利用規約）を管理するリポジトリです。GitHub Pages（`main` ブランチの `/docs`）で公開しています。
 
 - サポート: https://taaaaho.github.io/kikenbutsu/
 - プライバシーポリシー: https://taaaaho.github.io/kikenbutsu/privacy.html
