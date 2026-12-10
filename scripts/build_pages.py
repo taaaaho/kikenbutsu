@@ -8,7 +8,8 @@ from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 APP = "危険物乙4・甲種・丙種 問題集と模試（非公式）"
-APP_STORE = "https://apps.apple.com/jp/app/id6819255265"
+APP_ID = "6819255265"
+APP_STORE = f"https://apps.apple.com/jp/app/id{APP_ID}"
 DEVELOPER = "Takaho Hayashi(個人開発)"
 MAIL = "appfactorycloud@gmail.com"
 UPDATED = "2026年11月23日"
@@ -29,6 +30,7 @@ def page(fname: str, title: str, body: str, desc: str) -> None:
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id={APP_ID}">
 <title>{title} | {APP}</title>
 <meta name="description" content="{desc}">
 <link rel="icon" href="icon.png">
@@ -66,6 +68,7 @@ def page(fname: str, title: str, body: str, desc: str) -> None:
 
 
 SUPPORT = f"""<h2>サポート</h2>
+<p class="appstore"><a class="appstore-btn" href="{APP_STORE}">App Storeでダウンロード</a></p>
 <p>iPhone・iPad向け学習アプリのサポートページです。開発・運営: {DEVELOPER}<br>
 App Store: <a href="{APP_STORE}">{APP}</a></p>
 <p>「{APP}」をご利用いただきありがとうございます。危険物取扱者試験の乙種第4類・甲種・乙種第1・2・3・5・6類・丙種に対応し、3科目それぞれの正答率を本番の出題数に当てはめて60%に届かない科目を表示します。選択肢ごとの解説つきの問題演習・○×演習・暗記カード・本番形式の模擬試験・物質の早見表・指定数量の倍数ドリルで学習できます。</p>
