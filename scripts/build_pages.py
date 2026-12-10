@@ -69,6 +69,7 @@ def page(fname: str, title: str, body: str, desc: str) -> None:
 
 SUPPORT = f"""<h2>サポート</h2>
 <p class="appstore"><a class="appstore-btn" href="{APP_STORE}">App Storeでダウンロード</a></p>
+<p>試験の科目と問題数・受験手数料・種類ごとの合格率とアプリの紹介は、<a href="https://takeiho.com/apps/kikenbutsu/">危険物乙4・甲種・丙種 問題集と模試のページ(takeiho.com)</a>にまとめています。</p>
 <p>iPhone・iPad向け学習アプリのサポートページです。開発・運営: {DEVELOPER}<br>
 App Store: <a href="{APP_STORE}">{APP}</a></p>
 <p>「{APP}」をご利用いただきありがとうございます。危険物取扱者試験の乙種第4類・甲種・乙種第1・2・3・5・6類・丙種に対応し、3科目それぞれの正答率を本番の出題数に当てはめて60%に届かない科目を表示します。選択肢ごとの解説つきの問題演習・○×演習・暗記カード・本番形式の模擬試験・物質の早見表・指定数量の倍数ドリルで学習できます。</p>
